@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  background-color: #050505;
+  color: white;
+  font-family: 'Inter', sans-serif;
+  /* CHANGE THIS: From 'hidden' to 'auto' or just remove it */
+  overflow-y: auto; 
+  overflow-x: hidden;
+}
+
+/* Ensure the 3D background doesn't create extra scroll space */
+canvas {
+  display: block;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar to match the dark theme */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a1a1a;
+  border-radius: 10px;
+}
